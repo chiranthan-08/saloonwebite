@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+:root {
+  --bg-obsidian: #090909;
+  --bg-charcoal: #141414;
+  --bg-elevated: #1c1a18;
+  --gold: #d4af62;
+  --champagne: #f1d99b;
+  --burgundy: #781f32;
+  --deep-red: #a82337;
+  --cream: #f7f1e8;
+  --white: #ffffff;
+  --muted: #b8b2a8;
+}
+
+@theme inline {
+  --color-obsidian: var(--bg-obsidian);
+  --color-charcoal: var(--bg-charcoal);
+  --color-elevated: var(--bg-elevated);
+  --color-gold: var(--gold);
+  --color-champagne: var(--champagne);
+  --color-burgundy: var(--burgundy);
+  --color-deep-red: var(--deep-red);
+  --color-cream: var(--cream);
+  --color-muted: var(--muted);
+  --font-serif: var(--font-playfair);
+  --font-sans: var(--font-manrope);
+  --font-script: var(--font-script);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #090909;
+  color: #f7f1e8;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background-color: #090909;
+  color: #f7f1e8;
+  font-family: var(--font-manrope), system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+.font-editorial {
+  font-family: var(--font-playfair), Georgia, serif;
+}
+
+.font-promotional-script {
+  font-family: var(--font-script), Georgia, serif;
+}
+
+.gold-hairline {
+  border-color: rgba(212, 175, 98, 0.25);
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #f1d99b 0%, #d4af62 55%, #b88f3c 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.luxury-surface {
+  background: linear-gradient(180deg, rgba(20, 20, 20, 0.94) 0%, rgba(9, 9, 9, 0.98) 100%);
+  border: 1px solid rgba(212, 175, 98, 0.22);
+}
+
+.burgundy-glow-surface {
+  background: radial-gradient(circle at top right, rgba(168, 35, 55, 0.24), transparent 55%),
+    linear-gradient(160deg, rgba(120, 31, 50, 0.28) 0%, rgba(20, 20, 20, 0.96) 55%, rgba(9, 9, 9, 1) 100%);
+  border: 1px solid rgba(212, 175, 98, 0.28);
+}
+
+.editorial-grain {
+  background-image: radial-gradient(rgba(241, 217, 155, 0.04) 1px, transparent 0);
+  background-size: 28px 28px;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #090909;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(212, 175, 98, 0.35);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(212, 175, 98, 0.6);
+}

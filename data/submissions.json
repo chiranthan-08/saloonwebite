@@ -1,0 +1,22 @@
+{
+  "appointments": [],
+  "memberships": [],
+  "analytics": [
+    {
+      "id": "0dd87282-6bc3-4004-8e53-c35ece57e3d5",
+      "event": "offer_view",
+      "label": "Keratin & \"Botex\" Hair Treatment",
+      "branchId": "byadarahalli",
+      "path": "/",
+      "createdAt": "2026-12-02T17:04:27.321Z"
+    },
+    {
+      "id": "26b273b0-09c3-424f-8793-c890f9c6b47f",
+      "event": "offer_view",
+      "label": "Women's Haircut + Hair Wash + Hair Setting",
+      "branchId": "byadarahalli",
+      "path": "/",
+      "createdAt": "2026-12-02T17:04:24.792Z"
+    }
+  ]
+}

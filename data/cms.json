@@ -1,0 +1,479 @@
+{
+  "updatedAt": "2026-12-02T00:00:00.000Z",
+  "brand": {
+    "brandName": "BEAUTY TRENDZ",
+    "tagline": "LOOK GOOD. FEEL BEAUTIFUL. BE TRENDZ.",
+    "city": "Bengaluru, Karnataka, India",
+    "centralWhatsappNumber": "919743861919",
+    "centralWhatsappConfirmed": false,
+    "contactEmail": "",
+    "instagramUrl": "https://www.instagram.com/beautytrendzsunkadakatte/",
+    "youtubeUrl": "https://www.youtube.com/@beautytrendzunisexsalon",
+    "aboutIntro": "Beauty Trendz is a growing unisex salon and grooming brand in Bengaluru offering hair styling, men's grooming, skin care, and hair treatments across multiple neighbourhood locations.",
+    "aboutPhilosophy": "We combine thoughtful consultation, contemporary styling, and consistent care across our Bengaluru branches—designed around how you look and feel every day.",
+    "aboutConfirmationNote": "Founding timeline, stylist bios, certifications, and detailed branch hours are editable by Beauty Trendz management prior to public launch.",
+    "heroAnnouncement": "Bengaluru Unisex Salon · 4 Operational Branches · Privilege Club from ₹99",
+    "showUpcomingBranch": true,
+    "upcomingBranchConfirmed": false,
+    "kannadaEnabled": false
+  },
+  "branches": [
+    {
+      "id": "byadarahalli",
+      "name": "Byadarahalli",
+      "slug": "byadarahalli",
+      "status": "operational",
+      "landmark": "Next to Royal Mart",
+      "streetAddress": "Address pending management confirmation (Byadarahalli, Bengaluru)",
+      "addressVerified": false,
+      "phone": "97438 61919",
+      "whatsappNumber": "919743861919",
+      "whatsappVerified": false,
+      "openingHours": "Hours to be confirmed by management",
+      "hoursVerified": false,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Beauty+Trendz+Unisex+Salon+Byadarahalli+Royal+Mart+Bengaluru",
+      "googleRating": 4.9,
+      "image": "/images/hero-salon.jpg",
+      "notes": "Established Bengaluru branch next to Royal Mart."
+    },
+    {
+      "id": "sunkadakatte",
+      "name": "Sunkadakatte",
+      "slug": "sunkadakatte",
+      "status": "operational",
+      "landmark": "Opposite Kenchamma Conventional Hall",
+      "streetAddress": "Address pending management confirmation (Sunkadakatte, Bengaluru)",
+      "addressVerified": false,
+      "phone": "98808 11919",
+      "whatsappNumber": "919880811919",
+      "whatsappVerified": false,
+      "openingHours": "Hours to be confirmed by management",
+      "hoursVerified": false,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Beauty+Trendz+Unisex+Salon+Sunkadakatte+Kenchamma+Conventional+Hall+Bengaluru",
+      "googleRating": 4.8,
+      "instagramUrl": "https://www.instagram.com/beautytrendzsunkadakatte/",
+      "image": "/images/hair-styling-1.jpg",
+      "notes": "Located opposite Kenchamma Conventional Hall."
+    },
+    {
+      "id": "kadabagere",
+      "name": "Kadabagere",
+      "slug": "kadabagere",
+      "status": "operational",
+      "landmark": "Near Mutturaya Swamy Temple",
+      "streetAddress": "Address pending management confirmation (Kadabagere, Bengaluru)",
+      "addressVerified": false,
+      "phone": "90365 71919",
+      "whatsappNumber": "919036571919",
+      "whatsappVerified": false,
+      "openingHours": "Hours to be confirmed by management",
+      "hoursVerified": false,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Beauty+Trendz+Unisex+Salon+Kadabagere+Mutturaya+Swamy+Temple+Bengaluru",
+      "googleRating": 4.8,
+      "image": "/images/mens-grooming.jpg",
+      "notes": "Located near Mutturaya Swamy Temple."
+    },
+    {
+      "id": "annapoorneshwari-nagar",
+      "name": "Annapoorneshwari Nagar",
+      "slug": "annapoorneshwari-nagar",
+      "status": "operational",
+      "landmark": "Next to Venkateshwara Garments",
+      "streetAddress": "Address pending management confirmation (Annapoorneshwari Nagar, Bengaluru)",
+      "addressVerified": false,
+      "phone": "81237 51919",
+      "secondaryPhone": "95356 66144 (Public listing — confirm primary)",
+      "whatsappNumber": "918123751919",
+      "whatsappVerified": false,
+      "openingHours": "Hours to be confirmed by management",
+      "hoursVerified": false,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Beauty+Trendz+Unisex+Salon+Annapoorneshwari+Nagar+Venkateshwara+Garments+Bengaluru",
+      "googleRating": 4.9,
+      "image": "/images/skincare-facial.jpg",
+      "notes": "Supplied opening flyer displays 81237 51919; public business listing displays 95356 66144. Confirm preferred routing in Admin."
+    },
+    {
+      "id": "andrahalli",
+      "name": "Andrahalli",
+      "slug": "andrahalli",
+      "status": "upcoming",
+      "landmark": "Location announced in supplied flyer — Coming Soon",
+      "streetAddress": "Upcoming branch — exact address & opening date pending confirmation",
+      "addressVerified": false,
+      "phone": "Confirm with central team",
+      "whatsappNumber": "919743861919",
+      "whatsappVerified": false,
+      "openingHours": "Coming Soon",
+      "hoursVerified": false,
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Andrahalli+Bengaluru",
+      "image": "/images/keratin-treatment.jpg",
+      "notes": "Identified as an upcoming branch in the supplied flyer. Displayed as Coming Soon subject to management confirmation."
+    }
+  ],
+  "services": [
+    {
+      "id": "womens-haircut-package",
+      "name": "Women's Haircut, Hair Wash & Hair Setting",
+      "category": "women",
+      "categoryLabel": "Women's Services",
+      "description": "Tailored haircut paired with a refreshing hair wash and signature blow-dry hair setting.",
+      "priceLabel": "₹299 (Promotional Offer)",
+      "priceVerified": true,
+      "durationLabel": "Duration to be confirmed",
+      "durationVerified": false,
+      "availableBranchIds": [
+        "byadarahalli",
+        "sunkadakatte",
+        "kadabagere",
+        "annapoorneshwari-nagar"
+      ],
+      "availabilityVerified": false,
+      "image": "/images/hair-styling-1.jpg",
+      "featuredOnHome": true,
+      "managementNote": "Verify branch-level eligibility and standard vs. promotional pricing."
+    },
+    {
+      "id": "womens-hair-styling",
+      "name": "Hair Styling & Haircuts",
+      "category": "women",
+      "categoryLabel": "Women's Services",
+      "description": "Precision cuts, occasion styling, and smooth finishing curated to complement your features.",
+      "priceLabel": "Menu pricing editable by management",
+      "priceVerified": false,
+      "durationLabel": "Duration to be confirmed",
+      "durationVerified": false,
+      "availableBranchIds": [
+        "byadarahalli",
+        "sunkadakatte"
+      ],
+      "availabilityVerified": false,
+      "image": "/images/hair-styling-2.jpg",
+      "featuredOnHome": true
+    },
+    {
+      "id": "womens-hair-wash-setting",
+      "name": "Hair Wash & Hair Setting",
+      "category": "women",
+      "categoryLabel": "Women's Services",
+      "description": "Cleansing wash and structured blow-dry setting for effortless volume and shine.",
+      "priceLabel": "Menu pricing editable by management",
+      "priceVerified": false,
+      "durationLabel": "Duration to be confirmed",
+      "durationVerified": false,
+      "availableBranchIds": [
+        "byadarahalli",
+        "sunkadakatte"
+      ],
+      "availabilityVerified": false,
+      "image": "/images/hair-styling-1.jpg",
+      "featuredOnHome": true
+    },
+    {
+      "id": "mens-grooming-package",
+      "name": "Men's Haircut, Beard Trim & Hair Wash",
+      "category": "men",
+      "categoryLabel": "Men's Services",
+      "description": "Sharp haircut, sculpted beard trim, and invigorating hair wash for a crisp finished look.",
+      "priceLabel": "₹149 (Promotional Offer)",
+      "priceVerified": true,
+      "durationLabel": "Duration to be confirmed",
+      "durationVerified": false,
+      "availableBranchIds": [
+        "byadarahalli",
+        "sunkadakatte",
+        "kadabagere",
+        "annapoorneshwari-nagar"
+      ],
+      "availabilityVerified": false,
+      "image": "/images/mens-grooming.jpg",
+      "featuredOnHome": true,
+      "managementNote": "Verify branch-level eligibility and standard vs. promotional pricing."
+    },
+    {
+      "id": "mens-beard-grooming",
+      "name": "Beard Styling, Trimming & Grooming",
+      "category": "men",
+      "categoryLabel": "Men's Services",
+      "description": "Detailed beard shaping, clean line work, and tailored grooming treatments.",
+      "priceLabel": "Menu pricing editable by management",
+      "priceVerified": false,
+      "durationLabel": "Duration to be confirmed",
+      "durationVerified": false,
+      "availableBranchIds": [
+        "byadarahalli",
+        "sunkadakatte",
+        "kadabagere"
+      ],
+      "availabilityVerified": false,
+      "image": "/images/mens-grooming.jpg",
+      "featuredOnHome": true
+    },
+    {
+      "id": "silver-hydra-facial",
+      "name": "Silver Hydra Facial",
+      "category": "skincare",
+      "categoryLabel": "Skin Care & Facials",
+      "description": "Hydrating facial ritual designed to refresh skin clarity, texture, and luminous balance.",
+      "priceLabel": "₹999 (Promotional Offer)",
+      "priceVerified": true,
+      "durationLabel": "Duration to be confirmed",
+      "durationVerified": false,
+      "availableBranchIds": [
+        "byadarahalli",
+        "sunkadakatte",
+        "kadabagere",
+        "annapoorneshwari-nagar"
+      ],
+      "availabilityVerified": false,
+      "image": "/images/skincare-facial.jpg",
+      "featuredOnHome": true,
+      "managementNote": "Confirm full facial catalogue and branch availability."
+    },
+    {
+      "id": "keratin-hair-treatment",
+      "name": "Keratin & \"Botex\" Hair Treatment",
+      "category": "haircare",
+      "categoryLabel": "Hair Treatments & Keratin",
+      "description": "Smoothing and restorative hair treatment to tame frizz and enhance mirror-like gloss.",
+      "priceLabel": "₹3,999 (Promotional Offer)",
+      "priceVerified": true,
+      "durationLabel": "Duration to be confirmed",
+      "durationVerified": false,
+      "availableBranchIds": [
+        "byadarahalli",
+        "sunkadakatte",
+        "kadabagere",
+        "annapoorneshwari-nagar"
+      ],
+      "availabilityVerified": false,
+      "image": "/images/keratin-treatment.jpg",
+      "featuredOnHome": true,
+      "managementNote": "Exact treatment name (\"Botex\" / Botox) and hair-length conditions to be confirmed by management."
+    }
+  ],
+  "offers": [
+    {
+      "id": "grand-opening-annapoorneshwari",
+      "title": "Grand Opening — 50% OFF All Services",
+      "subtitle": "Annapoorneshwari Nagar Branch Launch",
+      "priceLabel": "50% OFF",
+      "badge": "Branch Launch Offer",
+      "eligibleBranchIds": [
+        "annapoorneshwari-nagar"
+      ],
+      "eligibilityLabel": "Annapoorneshwari Nagar branch (Next to Venkateshwara Garments)",
+      "terms": [
+        "Applies specifically to the Annapoorneshwari Nagar grand-opening promotion shown in the supplied flyer.",
+        "Any separate all-branch welcome coupon terms are tracked independently and require management confirmation before combining.",
+        "Offer dates and service exclusions to be confirmed by salon management."
+      ],
+      "requiresManagementApproval": true,
+      "published": true,
+      "featuredOnHome": true
+    },
+    {
+      "id": "offer-womens-haircut",
+      "title": "Women's Haircut + Hair Wash + Hair Setting",
+      "subtitle": "Complete Signature Hair Styling Package",
+      "priceLabel": "₹299",
+      "badge": "Flyer Special",
+      "eligibleBranchIds": [
+        "byadarahalli",
+        "sunkadakatte",
+        "kadabagere",
+        "annapoorneshwari-nagar"
+      ],
+      "eligibilityLabel": "Confirm participating branches with salon desk",
+      "terms": [
+        "Price sourced from supplied promotional flyer.",
+        "Branch validity and offer expiry date configurable in Admin CMS."
+      ],
+      "requiresManagementApproval": true,
+      "published": true,
+      "featuredOnHome": true,
+      "serviceId": "womens-haircut-package"
+    },
+    {
+      "id": "offer-mens-grooming",
+      "title": "Men's Haircut + Beard Trim + Hair Wash",
+      "subtitle": "Precision Grooming Trio",
+      "priceLabel": "₹149",
+      "badge": "Flyer Special",
+      "eligibleBranchIds": [
+        "byadarahalli",
+        "sunkadakatte",
+        "kadabagere",
+        "annapoorneshwari-nagar"
+      ],
+      "eligibilityLabel": "Confirm participating branches with salon desk",
+      "terms": [
+        "Price sourced from supplied promotional flyer.",
+        "Branch validity and offer expiry date configurable in Admin CMS."
+      ],
+      "requiresManagementApproval": true,
+      "published": true,
+      "featuredOnHome": true,
+      "serviceId": "mens-grooming-package"
+    },
+    {
+      "id": "offer-silver-hydra-facial",
+      "title": "Silver Hydra Facial",
+      "subtitle": "Skin Care & Glow Session",
+      "priceLabel": "₹999",
+      "badge": "Skin Care Offer",
+      "eligibleBranchIds": [
+        "byadarahalli",
+        "sunkadakatte",
+        "kadabagere",
+        "annapoorneshwari-nagar"
+      ],
+      "eligibilityLabel": "Confirm participating branches with salon desk",
+      "terms": [
+        "Price sourced from supplied promotional flyer.",
+        "Branch validity and offer expiry date configurable in Admin CMS."
+      ],
+      "requiresManagementApproval": true,
+      "published": true,
+      "featuredOnHome": true,
+      "serviceId": "silver-hydra-facial"
+    },
+    {
+      "id": "offer-keratin-treatment",
+      "title": "Keratin & \"Botex\" Hair Treatment",
+      "subtitle": "Smoothing & Shine Ritual",
+      "priceLabel": "₹3,999",
+      "badge": "Hair Care Offer",
+      "eligibleBranchIds": [
+        "byadarahalli",
+        "sunkadakatte",
+        "kadabagere",
+        "annapoorneshwari-nagar"
+      ],
+      "eligibilityLabel": "Confirm participating branches with salon desk",
+      "terms": [
+        "Exact treatment name (\"Botex\") and hair-length conditions require management confirmation.",
+        "Branch validity and offer expiry date configurable in Admin CMS."
+      ],
+      "requiresManagementApproval": true,
+      "published": true,
+      "featuredOnHome": true,
+      "serviceId": "keratin-hair-treatment"
+    }
+  ],
+  "privilegeTiers": [
+    {
+      "id": "silver",
+      "name": "SILVER MEMBERSHIP",
+      "priceInr": 99,
+      "tagline": "Entry tier to the Beauty Trendz Privilege Club",
+      "accentColor": "#D6D6D6",
+      "benefits": [
+        "Confirmed Silver tier discounts & perks to be published by management",
+        "Priority enquiry updates for seasonal salon offers (pending confirmation)"
+      ],
+      "benefitsConfirmed": false,
+      "validityPeriod": "To be confirmed by management (e.g., 1 Year)",
+      "renewalConditions": "To be confirmed by management",
+      "discountEligibility": "To be confirmed by management",
+      "branchAvailability": "Confirm single-branch vs. all-branch validity",
+      "terms": [
+        "Membership benefits, exclusions, and transferability are awaiting final sign-off from Beauty Trendz management."
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "GOLD MEMBERSHIP",
+      "priceInr": 499,
+      "tagline": "Enhanced year-round salon privileges",
+      "accentColor": "#D4AF62",
+      "benefits": [
+        "Confirmed Gold tier discounts & member-only offers to be published by management",
+        "Eligible seasonal or occasion privileges (pending confirmation)"
+      ],
+      "benefitsConfirmed": false,
+      "validityPeriod": "To be confirmed by management (e.g., 1 Year)",
+      "renewalConditions": "To be confirmed by management",
+      "discountEligibility": "To be confirmed by management",
+      "branchAvailability": "Confirm single-branch vs. all-branch validity",
+      "terms": [
+        "Membership benefits, exclusions, and transferability are awaiting final sign-off from Beauty Trendz management."
+      ]
+    },
+    {
+      "id": "diamond",
+      "name": "DIAMOND MEMBERSHIP",
+      "priceInr": 999,
+      "tagline": "Our premier tier for frequent salon guests",
+      "accentColor": "#F1D99B",
+      "benefits": [
+        "Confirmed Diamond tier discounts & priority privileges to be published by management",
+        "Top-tier annual savings & exclusive campaign access (pending confirmation)"
+      ],
+      "benefitsConfirmed": false,
+      "validityPeriod": "To be confirmed by management (e.g., 1 Year)",
+      "renewalConditions": "To be confirmed by management",
+      "discountEligibility": "To be confirmed by management",
+      "branchAvailability": "Confirm single-branch vs. all-branch validity",
+      "terms": [
+        "Membership benefits, exclusions, and transferability are awaiting final sign-off from Beauty Trendz management."
+      ]
+    }
+  ],
+  "testimonials": [],
+  "gallery": [
+    {
+      "id": "gal-1",
+      "title": "Obsidian & Champagne Gold Salon Suite",
+      "category": "Salon Interiors",
+      "image": "/images/hero-salon.jpg",
+      "alt": "Luxury dark obsidian and champagne gold salon interior concept",
+      "isBrandPlaceholder": true,
+      "captionNote": "Editorial brand visual — replace with verified Beauty Trendz branch interior photography in Admin CMS."
+    },
+    {
+      "id": "gal-2",
+      "title": "Signature Blowout & Wave Styling",
+      "category": "Hair Styling",
+      "image": "/images/hair-styling-1.jpg",
+      "alt": "Glossy dark wavy hair styling editorial visual",
+      "isBrandPlaceholder": true,
+      "captionNote": "Editorial concept visual — upload real Beauty Trendz hair styling photos before launch."
+    },
+    {
+      "id": "gal-3",
+      "title": "Precision Men's Grooming",
+      "category": "Men's Grooming",
+      "image": "/images/mens-grooming.jpg",
+      "alt": "Editorial men's haircut and beard grooming visual",
+      "isBrandPlaceholder": true,
+      "captionNote": "Editorial concept visual — upload real Beauty Trendz grooming photos before launch."
+    },
+    {
+      "id": "gal-4",
+      "title": "Hydrating Skin Care Suite",
+      "category": "Skin Care",
+      "image": "/images/skincare-facial.jpg",
+      "alt": "Luxury facial treatment in dark and gold spa lighting",
+      "isBrandPlaceholder": true,
+      "captionNote": "Editorial concept visual — upload real Beauty Trendz skincare suite photos before launch."
+    },
+    {
+      "id": "gal-5",
+      "title": "Keratin Gloss Finish",
+      "category": "Hair Treatments",
+      "image": "/images/keratin-treatment.jpg",
+      "alt": "Ultra-glossy dark hair treatment finish editorial visual",
+      "isBrandPlaceholder": true,
+      "captionNote": "Editorial concept visual — upload consented Beauty Trendz client results before launch."
+    },
+    {
+      "id": "gal-6",
+      "title": "Editorial Hair Artistry",
+      "category": "Hair Styling",
+      "image": "/images/hair-styling-2.jpg",
+      "alt": "Luxury brush styling in warm gold salon light",
+      "isBrandPlaceholder": true,
+      "captionNote": "Editorial concept visual — upload real Beauty Trendz stylist work before launch."
+    }
+  ]
+}
